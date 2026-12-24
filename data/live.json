@@ -285,7 +285,7 @@
       "id": "annolabel",
       "size": "half",
       "tone": "forest",
-      "newVersionOnline": false,
+      "newVersionOnline": true,
       "now": {
         "en": {
           "say": "Your AI agent marks what is in a photo. You check it.",
