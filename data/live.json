@@ -440,7 +440,7 @@
       "id": "open-portfolio",
       "size": "half",
       "tone": "forest",
-      "newVersionOnline": false,
+      "newVersionOnline": true,
       "now": {
         "en": {
           "say": "One text file becomes your portfolio. Free, and it is yours.",
