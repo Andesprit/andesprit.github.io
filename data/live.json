@@ -1,0 +1,470 @@
+{
+  "about": "What the home page shows for each product. `now` is what a visitor can use today. `next` is the version made on 2026-12-24. After you publish that version, set newVersionOnline to true and run `npm run build`. Products without `next` have nothing waiting. Products without `now` are new: they stay off the page until their switch is on, and they need their address in `url` first.",
+  "products": [
+    {
+      "id": "chord-changes",
+      "size": "wide",
+      "tone": "forest",
+      "now": {
+        "en": {
+          "say": "Play your own guitar. The app hears which notes you got right.",
+          "touch": "Press a chord.",
+          "open": "Practice now"
+        },
+        "es": {
+          "say": "Toca tu propia guitarra. La app oye qué notas te salieron bien.",
+          "touch": "Toca un acorde.",
+          "open": "Practicar ahora"
+        }
+      }
+    },
+    {
+      "id": "fairsplit",
+      "anchor": "fair-split",
+      "size": "side",
+      "tone": "mist",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Who earns more pays more of each shared bill.",
+          "touch": "Move the line between their incomes.",
+          "open": "Open FairSplit"
+        },
+        "es": {
+          "say": "Quien gana más, paga más de cada gasto.",
+          "touch": "Mueve la línea entre los dos ingresos.",
+          "open": "Abrir FairSplit"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "Each person is a tank of water. When the water meets the line, nobody owes anybody.",
+          "touch": "Change what Ana paid.",
+          "open": "Open FairSplit"
+        },
+        "es": {
+          "say": "Cada persona es un tanque de agua. Cuando el agua llega a la línea, nadie le debe a nadie.",
+          "touch": "Cambia lo que pagó Ana.",
+          "open": "Abrir FairSplit"
+        }
+      }
+    },
+    {
+      "id": "day-conductor",
+      "size": "wide",
+      "tone": "sky",
+      "now": {
+        "en": {
+          "say": "Each task you finish grows a tree on your farm.",
+          "touch": "Finish a task.",
+          "open": "Plan a day"
+        },
+        "es": {
+          "say": "Cada tarea que terminas hace crecer un árbol en tu finca.",
+          "touch": "Termina una tarea.",
+          "open": "Planear un día"
+        }
+      }
+    },
+    {
+      "id": "dictaria",
+      "size": "side",
+      "tone": "forest",
+      "now": {
+        "en": {
+          "say": "Your meeting becomes notes and tasks. By default, it stays on your computer.",
+          "touch": "End the call.",
+          "open": "Get Dictaria"
+        },
+        "es": {
+          "say": "Tu reunión se convierte en notas y tareas. Se queda en tu computador, salvo que decidas otra cosa.",
+          "touch": "Termina la llamada.",
+          "open": "Descargar Dictaria"
+        }
+      }
+    },
+    {
+      "id": "quire-writer",
+      "size": "side",
+      "tone": "mist",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Your AI agent corrects the text. Nothing changes until you say yes.",
+          "touch": "Decide on three corrections.",
+          "open": "See Quire Writer"
+        },
+        "es": {
+          "say": "Tu agente de IA corrige el texto. Nada cambia hasta que digas que sí.",
+          "touch": "Decide sobre tres correcciones.",
+          "open": "Ver Quire Writer"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "Your AI agent corrects the text in red, like an editor. Nothing changes until you say yes.",
+          "touch": "Decide on three corrections.",
+          "open": "See Quire Writer"
+        },
+        "es": {
+          "say": "Tu agente de IA corrige el texto en rojo, como un editor. Nada cambia hasta que digas que sí.",
+          "touch": "Decide sobre tres correcciones.",
+          "open": "Ver Quire Writer"
+        }
+      }
+    },
+    {
+      "id": "whisper-pal",
+      "name": "Whisper Pal",
+      "url": "",
+      "size": "half",
+      "tone": "forest",
+      "newVersionOnline": false,
+      "next": {
+        "en": {
+          "say": "Hold a key, talk, let go. The words are at your cursor.",
+          "touch": "Hold the button.",
+          "open": "Get Whisper Pal"
+        },
+        "es": {
+          "say": "Mantén una tecla, habla y suelta. Las palabras quedan en tu cursor.",
+          "touch": "Mantén presionado el botón.",
+          "open": "Descargar Whisper Pal"
+        }
+      }
+    },
+    {
+      "id": "jupyter-improver",
+      "name": "Jupyter Improver",
+      "url": "",
+      "size": "half",
+      "tone": "forest",
+      "newVersionOnline": false,
+      "next": {
+        "en": {
+          "say": "A messy notebook goes in. A clean one comes out. Nothing to install.",
+          "touch": "Press a messy cell.",
+          "open": "Clean a notebook"
+        },
+        "es": {
+          "say": "Entra un notebook desordenado. Sale uno limpio. No instalas nada.",
+          "touch": "Toca una celda desordenada.",
+          "open": "Limpiar un notebook"
+        }
+      }
+    },
+    {
+      "id": "la-cuadra",
+      "name": "La Cuadra",
+      "url": "",
+      "size": "side",
+      "tone": "sky",
+      "newVersionOnline": false,
+      "next": {
+        "en": {
+          "say": "Is this rent fair? Your home is the red building.",
+          "touch": "Pull the red roof.",
+          "open": "Check a rent"
+        },
+        "es": {
+          "say": "¿Es justo este arriendo? Tu casa es el edificio rojo.",
+          "touch": "Jala el techo rojo.",
+          "open": "Revisar un arriendo"
+        }
+      }
+    },
+    {
+      "id": "jetbreak",
+      "size": "wide",
+      "tone": "night",
+      "now": {
+        "en": {
+          "say": "Fly and fight against bots, or with up to 20 players.",
+          "touch": "Hold to fly.",
+          "open": "Play on a computer"
+        },
+        "es": {
+          "say": "Vuela y pelea contra bots, o con hasta 20 jugadores.",
+          "touch": "Mantén presionado para volar.",
+          "open": "Jugar en un computador"
+        }
+      }
+    },
+    {
+      "id": "simple-backtest",
+      "size": "side",
+      "tone": "forest",
+      "url": "https://simple-backtest.andesprit.com/",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Try a trading rule on past prices before you risk money.",
+          "touch": "Change the rule.",
+          "open": "See Simple Backtest"
+        },
+        "es": {
+          "say": "Prueba una regla de inversión con precios pasados antes de arriesgar dinero.",
+          "touch": "Cambia la regla.",
+          "open": "Ver Simple Backtest"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "A backtest that argues back. It tells you when a good result is probably luck.",
+          "touch": "Look for a rule that wins.",
+          "open": "See Simple Backtest"
+        },
+        "es": {
+          "say": "Un backtest que te discute. Te dice cuándo un buen resultado es probablemente suerte.",
+          "touch": "Busca una regla que gane.",
+          "open": "Ver Simple Backtest"
+        }
+      }
+    },
+    {
+      "id": "smart-pomodoro",
+      "size": "wide",
+      "tone": "mist",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Work for as long as it goes well. The break grows with the work.",
+          "touch": "Pull the work longer.",
+          "open": "Start a session"
+        },
+        "es": {
+          "say": "Trabaja mientras te rinda. El descanso crece con el trabajo.",
+          "touch": "Alarga el trabajo.",
+          "open": "Empezar una sesión"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "Time, drawn to scale. Work longer, and the break under it grows.",
+          "touch": "Pull the work longer.",
+          "open": "Start a session"
+        },
+        "es": {
+          "say": "El tiempo, dibujado a escala. Trabaja más y crece el descanso de abajo.",
+          "touch": "Alarga el trabajo.",
+          "open": "Empezar una sesión"
+        }
+      }
+    },
+    {
+      "id": "web-editor",
+      "size": "half",
+      "tone": "forest",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Record your screen or camera and cut the video, all in the browser.",
+          "touch": "Tap the parts to cut.",
+          "open": "Record something"
+        },
+        "es": {
+          "say": "Graba tu pantalla o tu cámara y corta el video, todo en el navegador.",
+          "touch": "Toca las partes que sobran.",
+          "open": "Grabar algo"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "Press stop, and a first cut is ready. You finish it by crossing out words.",
+          "touch": "Press stop. Then decide what stays.",
+          "open": "Record something"
+        },
+        "es": {
+          "say": "Dale a parar y ya hay un primer corte. Lo terminas tachando palabras.",
+          "touch": "Dale a parar. Después decide qué se queda.",
+          "open": "Grabar algo"
+        }
+      }
+    },
+    {
+      "id": "annolabel",
+      "size": "half",
+      "tone": "forest",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Your AI agent marks what is in a photo. You check it.",
+          "touch": "Tap the things on the table.",
+          "open": "See AnnoLabel"
+        },
+        "es": {
+          "say": "Tu agente de IA marca lo que hay en una foto. Tú lo revisas.",
+          "touch": "Toca las cosas de la mesa.",
+          "open": "Ver AnnoLabel"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "Your AI agent draws the outlines, and each one gets a number. You check them.",
+          "touch": "Tap the things on the table.",
+          "open": "See AnnoLabel"
+        },
+        "es": {
+          "say": "Tu agente de IA dibuja los contornos y cada uno recibe un número. Tú los revisas.",
+          "touch": "Toca las cosas de la mesa.",
+          "open": "Ver AnnoLabel"
+        }
+      }
+    },
+    {
+      "id": "flow-atelier",
+      "size": "side",
+      "tone": "mist",
+      "url": "https://flow-atelier.andesprit.com/",
+      "now": {
+        "en": {
+          "say": "Tests and coding agents run in your order. When a step needs a person, it waits.",
+          "touch": "Start a run, then say yes or no.",
+          "open": "See Flow Atelier"
+        },
+        "es": {
+          "say": "Las pruebas y los agentes corren en tu orden. Si un paso necesita a una persona, espera.",
+          "touch": "Empieza y luego di sí o no.",
+          "open": "Ver Flow Atelier"
+        }
+      }
+    },
+    {
+      "id": "smart-nutrition",
+      "size": "half",
+      "tone": "forest",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Photograph a food label. It says how that food fits your goals.",
+          "touch": "Say what your goal is.",
+          "open": "Open Smart Nutrition"
+        },
+        "es": {
+          "say": "Toma una foto de una etiqueta. Te dice qué tan bien va esa comida con tus metas.",
+          "touch": "Di cuál es tu meta.",
+          "open": "Abrir Smart Nutrition"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "Write what you ate, and your day becomes a picture.",
+          "touch": "Write another food.",
+          "open": "Open Smart Nutrition"
+        },
+        "es": {
+          "say": "Escribe lo que comiste y tu día se vuelve una imagen.",
+          "touch": "Escribe otra comida.",
+          "open": "Abrir Smart Nutrition"
+        }
+      }
+    },
+    {
+      "id": "study-buddy",
+      "size": "half",
+      "tone": "forest",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Your notes become cards. The hard ones come back sooner.",
+          "touch": "Turn the card and say how it went.",
+          "open": "Make a deck"
+        },
+        "es": {
+          "say": "Tus apuntes se vuelven tarjetas. Las difíciles regresan antes.",
+          "touch": "Voltea la tarjeta y di cómo te fue.",
+          "open": "Crear un mazo"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "Every card is a line of ink. It fades as you forget it.",
+          "touch": "Turn the card and say how it went.",
+          "open": "Make a deck"
+        },
+        "es": {
+          "say": "Cada tarjeta es una línea de tinta. Se desvanece cuando la olvidas.",
+          "touch": "Voltea la tarjeta y di cómo te fue.",
+          "open": "Crear un mazo"
+        }
+      }
+    },
+    {
+      "id": "book-advisor",
+      "size": "side",
+      "tone": "mist",
+      "now": {
+        "en": {
+          "say": "Photograph a bookshelf. It says which of those books you will probably like.",
+          "touch": "Tap a book you love.",
+          "open": "Open book-advisor"
+        },
+        "es": {
+          "say": "Toma una foto de una biblioteca. Te dice cuáles de esos libros probablemente te gustarán.",
+          "touch": "Toca un libro que te encante.",
+          "open": "Abrir book-advisor"
+        }
+      }
+    },
+    {
+      "id": "audio-whisperer",
+      "size": "half",
+      "tone": "forest",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "Open a text and a voice reads it. The book never leaves your computer.",
+          "touch": "Press play. No sound here.",
+          "open": "Make an audiobook"
+        },
+        "es": {
+          "say": "Abre un texto y una voz lo lee. El libro nunca sale de tu computador.",
+          "touch": "Dale play. Aquí no hay sonido.",
+          "open": "Crear un audiolibro"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "Drop in a novel, take home an audiobook. When it is clear who speaks, a main character has its own voice.",
+          "touch": "Press play and see who talks. No sound here.",
+          "open": "Make an audiobook"
+        },
+        "es": {
+          "say": "Suelta una novela y llévate un audiolibro. Cuando es claro quién habla, un personaje principal tiene su propia voz.",
+          "touch": "Dale play y mira quién habla. Aquí no hay sonido.",
+          "open": "Crear un audiolibro"
+        }
+      }
+    },
+    {
+      "id": "open-portfolio",
+      "size": "half",
+      "tone": "forest",
+      "newVersionOnline": false,
+      "now": {
+        "en": {
+          "say": "One text file becomes your portfolio. Free, and it is yours.",
+          "touch": "Write your name.",
+          "open": "Make your portfolio"
+        },
+        "es": {
+          "say": "Un archivo de texto se convierte en tu portafolio. Es gratis y es tuyo.",
+          "touch": "Escribe tu nombre.",
+          "open": "Crear tu portafolio"
+        }
+      },
+      "next": {
+        "en": {
+          "say": "One text file. Four finished portfolios. Free, and yours.",
+          "touch": "Write your name. Try another design.",
+          "open": "Make your portfolio"
+        },
+        "es": {
+          "say": "Un archivo de texto. Cuatro portafolios terminados. Gratis y tuyos.",
+          "touch": "Escribe tu nombre. Prueba otro diseño.",
+          "open": "Crear tu portafolio"
+        }
+      }
+    }
+  ]
+}

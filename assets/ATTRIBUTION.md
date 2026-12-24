@@ -8,6 +8,10 @@
 
 Source-code licensing is separate from the illustrations. Each project's source availability and verified license evidence are recorded in `data/projects.json`.
 
+## Live pieces
+
+The farm, the farmer and the trees in `live/` are smaller copies of the art in Day Conductor. `live/city.webp` and `live/monk-*.webp` are smaller copies of the art in Jetbreak. Both products show this art online.
+
 ## Existing studio assets
 
-The existing landscape, studio mark and service illustrations retain their original roles. Archivo and Alegreya Sans are the original self-hosted font assets, unchanged. Pre-existing stock project images remain in the repository for history but are no longer used by the catalog cards.
+The studio mark retains its original role. The landscape photo and the service illustrations were removed when the site was redrawn. Archivo and Alegreya Sans are the original self-hosted font assets, unchanged. Pre-existing stock project images remain in the repository for history but are no longer used by the catalog cards.

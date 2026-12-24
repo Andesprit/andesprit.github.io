@@ -10,7 +10,7 @@ test('unpublishing removes generated cards and portfolio routes while preserving
  try{
   const site=resolve(temp,'site'),portfolio=resolve(temp,'portfolio');mkdirSync(site);
   for(const dir of ['scripts','data','agents','web-development','es','youtube-uploader'])cpSync(resolve(root,dir),resolve(site,dir),{recursive:true});
-  cpSync(resolve(root,'index.html'),resolve(site,'index.html'));symlinkSync(resolve(root,'assets'),resolve(site,'assets'));
+  for(const file of ['index.html','live.js','site.css'])cpSync(resolve(root,file),resolve(site,file));symlinkSync(resolve(root,'assets'),resolve(site,'assets'));
   const run=(name,args=[])=>execFileSync(process.execPath,[resolve(site,'scripts',name),...args],{cwd:site});
   run('build.mjs');run('sync-presence.mjs',['--portfolio',portfolio]);
   assert.ok(readFileSync(resolve(site,'index.html'),'utf8').includes('data-project="flow-atelier"'));

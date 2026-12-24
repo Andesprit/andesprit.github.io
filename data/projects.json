@@ -677,11 +677,11 @@
       },
       "platforms": [],
       "en": {
-        "description": "Track guitar chord-transition practice manually.",
+        "description": "Play your own guitar. The app hears which notes you got right.",
         "limitation": ""
       },
       "es": {
-        "description": "Registra manualmente la práctica de cambios de acordes de guitarra.",
+        "description": "Toca tu propia guitarra. La app oye qué notas te salieron bien.",
         "limitation": ""
       },
       "tags": [

@@ -1,0 +1,3 @@
+# GitHub Pages runs Jekyll. It never publishes folders that start with "_" or files that start with ".".
+# These are for the people who build the site, not for visitors. data/projects.json stays public.
+exclude: [scripts, functions, package.json, data/live.json]
