@@ -23,7 +23,7 @@
       "anchor": "fair-split",
       "size": "side",
       "tone": "mist",
-      "newVersionOnline": false,
+      "newVersionOnline": true,
       "now": {
         "en": {
           "say": "Who earns more pays more of each shared bill.",
@@ -225,7 +225,7 @@
       "id": "smart-pomodoro",
       "size": "wide",
       "tone": "mist",
-      "newVersionOnline": false,
+      "newVersionOnline": true,
       "now": {
         "en": {
           "say": "Work for as long as it goes well. The break grows with the work.",
@@ -255,7 +255,7 @@
       "id": "web-editor",
       "size": "half",
       "tone": "forest",
-      "newVersionOnline": false,
+      "newVersionOnline": true,
       "now": {
         "en": {
           "say": "Record your screen or camera and cut the video, all in the browser.",
