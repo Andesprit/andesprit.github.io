@@ -6,8 +6,8 @@ from email.message import EmailMessage
 
 import functions_framework
 
-TO = "andesprit.sa@gmail.com"
-GMAIL_USER = os.environ.get("GMAIL_USER", TO)
+TO = "support@andesprit.com"
+GMAIL_USER = os.environ["GMAIL_USER"]
 ALLOWED_ORIGINS = {
     "https://andesprit.com",
     "https://www.andesprit.com",
