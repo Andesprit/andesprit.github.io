@@ -59,12 +59,12 @@ function shell({ lang, path, other, title, description, body, home, script = '' 
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-${home ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [{ '@type': 'Organization', '@id': site + '/#org', name: 'Andesprit', url: site + '/', logo: site + '/favicon.svg', description, email: 'andesprit.sa@gmail.com', sameAs: ['https://github.com/Andesprit'] }, ...services[lang].map(s => ({ '@type': 'Service', name: s.name, provider: { '@id': site + '/#org' }, description: s.lead, url: site + s.path }))] })}</script>\n` : ''}<style>${css}</style>
+${home ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [{ '@type': 'Organization', '@id': site + '/#org', name: 'Andesprit', url: site + '/', logo: site + '/favicon.svg', description, email: 'support@andesprit.com', sameAs: ['https://github.com/Andesprit'] }, ...services[lang].map(s => ({ '@type': 'Service', name: s.name, provider: { '@id': site + '/#org' }, description: s.lead, url: site + s.path }))] })}</script>\n` : ''}<style>${css}</style>
 </head>
 <body id="top">
 ${head}
 ${body}
-<footer><div class="wrap"><p>Andesprit, ${w.from}. <a href="https://github.com/Andesprit">GitHub</a> <a href="mailto:andesprit.sa@gmail.com">andesprit.sa@gmail.com</a></p></div></footer>
+<footer><div class="wrap"><p>Andesprit, ${w.from}. <a href="https://github.com/Andesprit">GitHub</a> <a href="mailto:support@andesprit.com">support@andesprit.com</a></p></div></footer>
 <script src="/site.js?v=3" defer></script>${script}
 </body>
 </html>
@@ -113,7 +113,7 @@ const steps = lang => `<h3 class="how" id="method">${words[lang].howTitle}</h3><
 function contact(lang, versions) {
   const w = words[lang], hill = (x, y) => `<g class="rise"><path d="M${x - 62} 90L${x - 24} ${y + 26}L${x} ${y}L${x + 30} ${y + 34}L${x + 66} 90Z"/><path class="shade" d="M${x} ${y}L${x + 30} ${y + 34}L${x + 66} 90H${x + 14}L${x + 5} ${y + 40}Z"/></g>`;
   return `<section class="layer forest contact" id="contact" aria-labelledby="contact-h">${edge(33)}<div class="wrap"><div><h2 id="contact-h">${w.contactTitle}</h2><p class="lead">${w.contactLead}</p></div>
-<form id="contact-form" action="mailto:andesprit.sa@gmail.com" method="post" enctype="text/plain" data-empty="${w.empty}" data-wrong="${w.wrong}" data-sending="${w.sending}" data-sent="${w.sent}" data-failed="${w.failed}" data-mail="${w.mail}"><label>${w.need}<textarea name="message" required maxlength="5000" rows="5"></textarea></label>
+<form id="contact-form" action="mailto:support@andesprit.com" method="post" enctype="text/plain" data-empty="${w.empty}" data-wrong="${w.wrong}" data-sending="${w.sending}" data-sent="${w.sent}" data-failed="${w.failed}" data-mail="${w.mail}"><label>${w.need}<textarea name="message" required maxlength="5000" rows="5"></textarea></label>
 <div class="near" id="near" hidden data-peaks="${e(JSON.stringify(peaks(lang, versions)))}" data-found="${w.near.found}" data-none="${w.near.none}" data-adds="${w.near.adds}" data-line="${w.near.line}"><div class="hills" aria-hidden="true"><svg viewBox="0 0 390 90" preserveAspectRatio="none">${hill(65, 12)}${hill(195, 4)}${hill(325, 18)}</svg><p></p><p></p><p></p></div><div role="status"><p class="say">${w.near.hint}</p><ul></ul><p class="adds" hidden></p></div></div><label>${w.name}<input name="name" autocomplete="name" required maxlength="120"></label><label>${w.email}<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
 <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><button class="y" type="submit">${w.send}</button><p id="form-status" role="status"></p></form></div></section>`;
 }

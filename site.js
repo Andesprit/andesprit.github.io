@@ -60,7 +60,7 @@ form?.addEventListener('submit', async event => {
     form.reset(); reply([]); state.textContent = form.dataset.sent;
   } catch {
     const link = document.createElement('a');
-    link.href = `mailto:andesprit.sa@gmail.com?subject=${encodeURIComponent('Andesprit: ' + data.name)}&body=${encodeURIComponent(data.message)}`;
+    link.href = `mailto:support@andesprit.com?subject=${encodeURIComponent('Andesprit: ' + data.name)}&body=${encodeURIComponent(data.message)}`;
     link.textContent = form.dataset.mail;
     state.replaceChildren(form.dataset.failed + ' ', link);
   } finally { button.disabled = false; }

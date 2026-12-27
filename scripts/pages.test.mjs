@@ -90,4 +90,4 @@ test('the pages an outside company checks did not change', () => {
   const hash = path => createHash('sha256').update(readFileSync(new URL('../youtube-uploader/' + path, import.meta.url))).digest('hex').slice(0, 16);
   assert.deepEqual([hash('index.html'), hash('privacy/index.html'), hash('pages.css')], YOUTUBE);
 });
-const YOUTUBE = JSON.parse('["0dd6cc7ff85c3a79","aa328fb24a709a45","47179017df33b52f"]');
+const YOUTUBE = JSON.parse('["e0e9a6081812a4a7","72c6245f63f15757","47179017df33b52f"]');
